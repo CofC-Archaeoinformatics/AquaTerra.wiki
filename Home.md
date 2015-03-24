@@ -1,8 +1,4 @@
-Welcome to the AquaTerra wiki!
+Hello, and welcome to the AquaTerra Wiki!
 
-Pages that need creating:
-* Home Page: Handles Basic intro.
+AquaTerra is a plug-in that interfaces with the ArcGIS geographical mapping software provided by Esri.  Our team is adapting and refactoring the prototype with the intention of providing the modified python toolbox to the public.  The toolbox prototype was developed by James M.L. Newhard, Norman Levine, and Angelina Phebus.  The AquaTerra poster which was presented at the “ “ gives a visual representation of the actions of the toolbox, as well as a basic model of the components in which it works with.  If you have any questions or comments about the AquaTerra project, please contact either Dr.James Newhard or Dr.Norman Levine and they will answer you to the best of their ability.
 
-We will place Dr. Newhard's publication with full citation and link to the DOI on the home page.
-
-* Installation
